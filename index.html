@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bodyart Białystok — Tatuaż i Piercing</title>
+  <meta name="description" content="Bodyart Białystok — studio tatuażu i piercingu. Tatuaże, profesjonalne przekłucia i rezerwacja online.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/tattoo-01.jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <button class="brand" data-goto="hero" aria-label="Bodyart Białystok — strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/logo-bodyart.jpg" alt="">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">BODYART</span>
+          <span class="brand-sub">Tatuaż&nbsp;•&nbsp;Piercing</span>
+        </span>
+      </button>
+
+      <nav class="nav-desktop" aria-label="Nawigacja główna">
+        <button class="nav-link" data-goto="tatuaz">Tatuaż</button>
+        <button class="nav-link" data-goto="piercing">Piercing</button>
+        <button class="nav-link" data-goto="artysci">Artyści</button>
+        <button class="nav-link" data-goto="realizacje">Realizacje</button>
+        <button class="nav-link" data-goto="kontakt">Kontakt</button>
+        <a class="btn btn-gold btn-nav" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Umów wizytę</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-nav" aria-label="Nawigacja mobilna">
+      <button class="mobile-link" data-goto="tatuaz">Tatuaż</button>
+      <button class="mobile-link" data-goto="piercing">Piercing</button>
+      <button class="mobile-link" data-goto="artysci">Artyści</button>
+      <button class="mobile-link" data-goto="realizacje">Realizacje</button>
+      <button class="mobile-link" data-goto="kontakt">Kontakt</button>
+      <a class="btn btn-gold mobile-cta" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Umów wizytę</a>
+    </nav>
+    <p class="mobile-menu-foot">Bodyart Białystok — ul. Mackiewicza 1 lok. U7</p>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-section="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow hero-anim" style="--d:0s">Bodyart&nbsp;•&nbsp;Białystok</p>
+          <h1 class="hero-anim" style="--d:.12s">Tatuaż<br>i&nbsp;piercing<br><em>tworzone</em><br><em>z&nbsp;charakterem.</em></h1>
+          <p class="hero-lead hero-anim" style="--d:.24s">Indywidualne projekty, profesjonalny piercing i&nbsp;miejsce, w&nbsp;którym liczy się detal.</p>
+          <div class="hero-actions hero-anim" style="--d:.36s">
+            <a class="btn btn-gold" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Umów wizytę</a>
+            <button class="btn btn-ghost" data-goto="realizacje">Zobacz realizacje</button>
+          </div>
+        </div>
+        <div class="hero-media hero-anim-img">
+          <img src="assets/tattoo-01.jpeg" width="840" height="1120" alt="Tatuaż skorpiona na szyi wykonany w studiu Bodyart Białystok" fetchpriority="high">
+          <span class="hero-media-caption">Realizacja — Bodyart Białystok</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INTRO / BRAND ============ -->
+    <section class="intro" data-section="intro">
+      <span class="intro-ghost" aria-hidden="true">BODYART</span>
+      <div class="container intro-inner reveal">
+        <p class="intro-statement">BODYART to miejsce, w&nbsp;którym pomysł zamienia się w&nbsp;coś osobistego.</p>
+        <p class="intro-sub">Tatuaż, piercing i&nbsp;indywidualne podejście — od pierwszego pomysłu po finalny efekt.</p>
+      </div>
+    </section>
+
+    <!-- ============ USŁUGI ============ -->
+    <section class="services" data-section="tatuaz">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Oferta</p>
+          <h2>Tatuaż czy piercing?</h2>
+          <p class="section-sub">Znajdź coś dla siebie.</p>
+        </div>
+
+        <article class="service-row reveal">
+          <div class="service-media">
+            <img src="assets/tattoo-03.jpeg" width="1365" height="1820" alt="Kwiatowy rękaw w czerni i szarości — realizacja Bodyart" loading="lazy">
+            <span class="service-media-caption">Czerń i&nbsp;szarość — rękaw</span>
+          </div>
+          <div class="service-content">
+            <p class="service-index" aria-hidden="true">01</p>
+            <h3>Tatuaż</h3>
+            <p class="service-desc">Indywidualne projekty — od niewielkich realizacji po całodniowe sesje.</p>
+            <ul class="price-list">
+              <li><span>Mały tatuaż</span><span class="price">od 300 zł</span></li>
+              <li><span>Średni tatuaż</span><span class="price">od 800 zł</span></li>
+              <li><span>Całodniowa sesja 7h</span><span class="price">1500 zł</span></li>
+              <li><span>Konsultacja</span><span class="price">bezpłatna</span></li>
+            </ul>
+            <a class="link-cta" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Umów tatuaż</a>
+          </div>
+        </article>
+
+        <article class="service-row service-row-reverse reveal">
+          <div class="service-media">
+            <img src="assets/piercing-01.jpeg" width="1365" height="1820" alt="Piercing ucha — helix i płatek z delikatną biżuterią" loading="lazy">
+            <span class="service-media-caption">Piercing ucha</span>
+          </div>
+          <div class="service-content">
+            <p class="service-index" aria-hidden="true">02</p>
+            <h3>Piercing</h3>
+            <p class="service-desc">Profesjonalne przekłucia oraz odpowiednio dobrana biżuteria.</p>
+            <ul class="price-list">
+              <li><span>Piercing</span><span class="price">od 140 zł</span></li>
+              <li><span>2x piercing</span><span class="price">280 zł</span></li>
+              <li><span>3x piercing</span><span class="price">380 zł</span></li>
+            </ul>
+            <p class="service-tags">Uszy • Usta • Twarz • Ciało • Piercing combo</p>
+            <p class="service-note">Podstawowa biżuteria z&nbsp;tytanu implantacyjnego F136.</p>
+            <a class="link-cta" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Umów piercing</a>
+          </div>
+        </article>
+
+        <p class="services-foot reveal">Pełna oferta i&nbsp;wolne terminy dostępne na Booksy.</p>
+      </div>
+    </section>
+
+    <!-- ============ REALIZACJE ============ -->
+    <section class="gallery" data-section="realizacje">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Nasze realizacje</h2>
+          <p class="section-sub">Każdy projekt zaczyna się od pomysłu.</p>
+        </div>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Filtry galerii">
+          <button class="filter-btn is-active" data-filter="all">Wszystkie</button>
+          <button class="filter-btn" data-filter="tattoo">Tatuaż</button>
+          <button class="filter-btn" data-filter="piercing">Piercing</button>
+        </div>
+
+        <div class="masonry" id="masonry">
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-06.jpeg" width="1440" height="1440" alt="Tatuaż na plecach — motyw nordycki z krukiem" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="piercing">
+            <div class="masonry-media">
+              <img src="assets/piercing-01.jpeg" width="1365" height="1820" alt="Piercing ucha — helix i płatek" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Piercing</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-02.jpeg" width="673" height="673" alt="Tatuaż kwiatów i tygrysów wzdłuż kręgosłupa" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-07.jpeg" width="1236" height="1492" alt="Realistyczny tatuaż pandy na przedramieniu" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="piercing">
+            <div class="masonry-media">
+              <img src="assets/piercing-02.jpeg" width="1365" height="1820" alt="Piercing daith ze złotą biżuterią" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Piercing</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-05.jpeg" width="1440" height="1918" alt="Delikatny kwiatowy tatuaż na udzie" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-04.jpeg" width="1440" height="1920" alt="Tatuaż króla pik na przedramieniu" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="piercing">
+            <div class="masonry-media">
+              <img src="assets/piercing-03.jpeg" width="1365" height="1820" alt="Podwójny piercing na dole pleców" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Piercing</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-03.jpeg" width="1365" height="1820" alt="Kwiatowy rękaw w czerni i szarości" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-01.jpeg" width="840" height="1120" alt="Tatuaż skorpiona na szyi" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="piercing">
+            <div class="masonry-media">
+              <img src="assets/piercing-04.jpeg" width="1365" height="1820" alt="Piercing pępka" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Piercing</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-08.jpeg" width="1104" height="1472" alt="Graficzny tatuaż czaszki z łańcuchem na łydce" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-09.jpeg" width="1440" height="1918" alt="Abstrakcyjny tatuaż na szyi" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="piercing">
+            <div class="masonry-media">
+              <img src="assets/piercing-05.jpeg" width="466" height="621" alt="Piercing ust i okolic warg" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Piercing</figcaption>
+          </figure>
+          <figure class="masonry-item reveal" data-category="tattoo">
+            <div class="masonry-media">
+              <img src="assets/tattoo-10.jpeg" width="1440" height="1920" alt="Tatuaż turbosprężarki z prędkościomierzem" loading="lazy">
+              <span class="masonry-overlay"><span>Zobacz</span></span>
+            </div>
+            <figcaption class="masonry-tag">Tatuaż</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PIERCING FEATURE ============ -->
+    <section class="piercing-feature" data-section="piercing">
+      <div class="container piercing-inner">
+        <div class="piercing-media reveal">
+          <img src="assets/piercing-02.jpeg" width="1365" height="1820" alt="Złota biżuteria w piercingu daith — zbliżenie" loading="lazy">
+        </div>
+        <div class="piercing-content reveal">
+          <p class="eyebrow">Piercing</p>
+          <h2>Detal ma znaczenie.</h2>
+          <p class="piercing-lead">Profesjonalne przekłucia, odpowiednio dobrana biżuteria i&nbsp;opieka na każdym etapie.</p>
+          <ul class="feature-list">
+            <li>Tytan implantacyjny F136</li>
+            <li>Indywidualny dobór przekłucia</li>
+            <li>Rezerwacja online</li>
+          </ul>
+          <a class="link-cta" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Sprawdź wolne terminy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARTYŚCI ============ -->
+    <section class="artists" data-section="artysci">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Studio</p>
+          <h2>Poznaj naszych artystów</h2>
+        </div>
+
+        <div class="artists-grid">
+          <article class="artist reveal">
+            <div class="artist-media">
+              <img src="assets/dawid-bienasz.jpeg" width="1160" height="1160" alt="Dawid Bienasz — Tattoo Artist, Bodyart Białystok" loading="lazy">
+            </div>
+            <div class="artist-meta">
+              <div>
+                <h3>Dawid Bienasz</h3>
+                <p>Tattoo Artist&nbsp;•&nbsp;Bodyart Białystok</p>
+              </div>
+              <span class="artist-num" aria-hidden="true">01</span>
+            </div>
+          </article>
+
+          <article class="artist artist-offset reveal">
+            <div class="artist-media">
+              <img src="assets/rafal-bienasz.jpeg" width="580" height="580" alt="Rafał Bienasz — Tattoo Artist, Bodyart Białystok" loading="lazy">
+            </div>
+            <div class="artist-meta">
+              <div>
+                <h3>Rafał Bienasz</h3>
+                <p>Tattoo Artist&nbsp;•&nbsp;Bodyart Białystok</p>
+              </div>
+              <span class="artist-num" aria-hidden="true">02</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final-cta" data-section="cta">
+      <div class="container final-cta-inner reveal">
+        <span class="cta-line" aria-hidden="true"></span>
+        <p class="eyebrow">Masz pomysł?</p>
+        <h2>Zróbmy z&nbsp;niego coś,<br>co zostanie z&nbsp;Tobą.</h2>
+        <a class="btn btn-gold btn-lg" href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Umów wizytę</a>
+      </div>
+    </section>
+
+    <!-- ============ KONTAKT ============ -->
+    <section class="contact" data-section="kontakt">
+      <div class="container">
+        <div class="contact-head reveal">
+          <p class="eyebrow">Kontakt</p>
+          <h2>Bodyart Białystok</h2>
+        </div>
+        <div class="contact-grid reveal">
+          <div class="contact-block">
+            <p class="contact-label">Adres</p>
+            <p class="contact-value">ul. Mackiewicza 1 lok. U7<br>Białystok</p>
+          </div>
+          <div class="contact-block">
+            <p class="contact-label">Telefon</p>
+            <p class="contact-value"><a href="tel:+48666618014">666 618 014</a></p>
+          </div>
+          <div class="contact-block">
+            <p class="contact-label">Rezerwacje i&nbsp;social media</p>
+            <p class="contact-value contact-links">
+              <a href="https://www.instagram.com/bodyart_bialystok/" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Booksy</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">
+          <img src="assets/logo-bodyart.jpg" alt="Logo Bodyart Białystok" loading="lazy">
+        </span>
+        <div>
+          <p class="footer-name">BODYART BIAŁYSTOK</p>
+          <p class="footer-tag">Tattoo&nbsp;•&nbsp;Piercing</p>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p>ul. Mackiewicza 1 lok. U7, Białystok</p>
+        <p><a href="tel:+48666618014">tel. 666 618 014</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/bodyart_bialystok/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://booksy.com/pl-pl/244945_bodyart-piercing-i-tatuaz-bialystok-dawid-bienasz_tatuaz-i-piercing_5869_bialystok#ba_s=seo" target="_blank" rel="noopener">Booksy</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Bodyart Białystok</p>
+      <p class="footer-concept">Projekt koncepcyjny</p>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zamknij podgląd">&#215;</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Poprzednie zdjęcie">&#8592;</button>
+    <figure class="lightbox-stage" id="lightboxStage">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption class="lightbox-counter" id="lightboxCounter"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Następne zdjęcie">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
